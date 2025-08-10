@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Bundle name and display name for the application -->
+    <key>CFBundleName</key>
+    <string>JanAI</string>
+    <key>CFBundleDisplayName</key>
+    <string>JanAI</string>
+
+    <!-- Unique bundle identifier (replace with your own) -->
+    <key>CFBundleIdentifier</key>
+    <string>com.example.JanAI</string>
+
+    <!-- Executable name -->
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <!-- Package type -->
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <!-- Versioning information -->
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+
+    <!-- Supported interface orientations (portrait only) -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+
+    <!-- Camera usage description required for barcode scanning -->
+    <key>NSCameraUsageDescription</key>
+    <string>バーコードをスキャンするためにカメラを使用します。</string>
+</dict>
+</plist>

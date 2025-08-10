@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Base URL of the Dify API (without the endpoint path). -->
+    <key>DIFY_API_BASE_URL</key>
+    <string>http://192.168.3.6/workflow/UdNOHwofmo4xABp6</string>
+
+    <!-- Path appended to the base URL for API calls (e.g. /workflows/run). -->
+    <key>DIFY_ENDPOINT_PATH</key>
+    <string>/workflows/run</string>
+
+    <!-- API key for authenticating with the Dify service. -->
+    <key>DIFY_API_KEY</key>
+    <string>app-FTVSLKi3qY0XoOTX1J60LRJQ</string>
+
+    <!-- Optional app identifier if required by the backend. -->
+    <key>DIFY_APP_ID</key>
+    <string></string>
+
+    <!-- Custom user agent string sent with requests. -->
+    <key>APP_USER_AGENT</key>
+    <string>JanAI/1.0 (iOS)</string>
+</dict>
+</plist>
